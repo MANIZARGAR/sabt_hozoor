@@ -317,7 +317,7 @@ const toPersianDigits = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷
 /* ---------- ساخت جدول: درس‌ها ستون، هفته‌ها ردیف ---------- */
 function buildTable() {
   const headCells = COURSES.map((course) => `<th scope="col">${course}</th>`).join("");
-  tableHead.innerHTML = `<tr><th scope="col">هفته</th>${headCells}</tr>`;
+  tableHead.innerHTML = `<tr><th scope="col">جلسه</th>${headCells}</tr>`;
 
   for (let week = 1; week <= WEEKS_COUNT; week++) {
     const cells = COURSES.map((course, courseIndex) => `
